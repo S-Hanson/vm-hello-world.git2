@@ -6,7 +6,7 @@ app = Flask(__name__)
 @app.route('/')
 def hello_world():
     # This is the message the VM will display in your browser
-    return 'Hello, World! I was successfully deployed from GitHub to your VM.'
+    return 'Hello, World! I was successfully deployed from GitHub to your VM. NUMBER 2!'
 
 # Run the application when the script is executed
 if __name__ == '__main__':
